@@ -118,3 +118,12 @@ description: 风格提示词库技能。源头是主人 2026-12-28 从 perchance
 | 油画（加强版） | 生成一幅布面油画：【画面描述】。直接画法，颜料笔触厚重可见，亚麻布纹理。规避：不要照片感 |
 
 合并说明：另一版 68 条全保留含老旧风格且未实测，本技能只取其中文模板与规避句形式，风格与尾巴以实测为准。
+
+## 补充实测（2026-12-29）
+
+| 风格 | 英文尾巴 | 中文模板 |
+|---|---|---|
+| 国风水墨 | traditional Chinese ink wash painting, shuimo, black ink brushstrokes, rice paper texture, elegant negative space | 生成一幅国风水墨画：【画面描述】。笔墨淋漓，宣纸质感，留白写意 |
+| 蒸汽朋克 | steampunk aesthetic, brass gears and clockwork, Victorian machinery, warm sepia tones | 生成一幅蒸汽朋克图像：【画面描述】。黄铜齿轮与发条机械，维多利亚工业风，暖棕色调 |
+
+汉服美女 24 风格展示图里游戏图标/奇幻地图两格以此二风格替代（人物主体更完整）；图标/地图风格本身仍在 24 种内。技能现共 26 种实测风格。
