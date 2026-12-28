@@ -2,7 +2,11 @@
 
 一个人物提示词，换一条风格尾巴，换一种风格。24 种风格全部在 GPT 生图上实测过，风格准确、人物不跑。
 
-![同一人物 12 种风格](showcase-same-character-12-styles.jpg)
+![汉服美女 12 种风格·一](showcase-hanfu-12-styles-1.jpg)
+
+![汉服美女 12 种风格·二](showcase-hanfu-12-styles-2.jpg)
+
+![女秘书同一人物 12 种风格](showcase-same-character-12-styles.jpg)
 
 第一排：生活照片 / 赛博朋克 / 绘画动漫 / 二次元
 第二排：吉卜力 / 水彩 / 浮世绘 / 黏土动画
