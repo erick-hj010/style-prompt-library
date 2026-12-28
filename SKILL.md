@@ -75,3 +75,8 @@ description: 用户要给人物、场景、图标或地图选择画风、写或�
 ## 出处与许可
 
 - 本技能为原创：风格配方、中文填空模板与实测记录由 Erick Hj 与晚晴整理制作，风格尾巴经 GPT 号池逐条实测筛选。随附原版对照文件为作者自有底稿，按原样保留。
+
+| 里番 | late-night anime OVA style, 1990s anime film aesthetic, rich cel shading, dramatic warm lighting, hand-drawn anime illustration | 生成一幅里番风格插画：【画面描述】。90年代OVA手绘感，浓郁赛璐璐上色，暖色戏剧光 |
+| 卡通 | American cartoon style, bold outlines, vibrant flat colors, exaggerated proportions, clean cel shading | 生成一幅美式卡通：【画面描述】。粗线条，平涂鲜艳色，夸张比例 |
+
+技能现共 28 种实测风格。汉服展示图第二张：里番/卡通替代游戏图标/奇幻地图两格。
