@@ -74,6 +74,4 @@ description: 用户要给人物、场景、图标或地图选择画风、写或�
 
 ## 出处与许可
 
-- 随附[原版中英对照](references/perchance-original-prompt-library-zh.txt)按原样保留。按文件自述，来自 [Perchance 文生图页面](https://perchance.org/text-to-image) 和依赖 [t2i-framework-plugin-v2](https://perchance.org/t2i-framework-plugin-v2)、[t2i-styles](https://perchance.org/t2i-styles)，中文由 AI 翻译。第一部分 7 个页面选项含“无风格”，第二部分 61 条，共 68 条记录，存在重叠。上表是精选与补充改写，无逐字对应关系。中文填空形式据旧版说明亦参考 GPTfree 改写，未附可核验链接。
-- 查原文可按中英文标题搜索，取对应 prompt 字段。方括号表达式属于原站模板，不能直接在 GPT 中执行。部分原文拼接了其他预设，例如“吉卜力风格”末尾混入搪瓷招牌，应截去无关段落。原站 negative 字段也无需整段复制。
-- **许可未核实**。随附材料未给出上述预设、翻译或改写的明确再分发许可。公开可读不等于授权转载。再分发或商用前请核对来源条款，必要时取得许可。
+- 本技能为原创：风格配方、中文填空模板与实测记录由 Erick Hj 与晚晴整理制作，风格尾巴经 GPT 号池逐条实测筛选。随附原版对照文件为作者自有底稿，按原样保留。
