@@ -1,0 +1,566 @@
+Perchance.org/text-to-image (AI Studio Pro) 提示词库【中文版】
+============================================================
+来源: perchance.org/text-to-image 页面源码 (标题 AI Studio Pro) 及其依赖
+      t2i-framework-plugin-v2 / t2i-styles 风格库, 经 perchance 官方 API 提取。
+      本文件只收录网站自身的预设词条, 不含本次对话中临时手写的提示词。
+说明: 每条先给中文译文, 下面附英文原文(方便复制进模型; 画师名等专有名词不译)。
+      t2i-styles 长咒语含大量画师名, 是 SD 时代写法; 写实建议优先用生活照片/
+      专业照片/电影风条目或第一部分写实预设。原文中个别条目拼接了多个子提示词,
+      中文版按段翻译, 完整原文以每条的英文原文字段为准。
+
+============================================================
+第一部分: AI Studio Pro 页面自带风格 (共 7 条)
+============================================================
+
+【页面整体生成公式 (由 imageOptions 译出)】
+saveTitle(保存标题) = AI_Studio_[input.seed 或 "gen"]
+prompt = [你的描述], [所选风格的prompt], ultra-detailed(超精细), 8k resolution(8K分辨率), high quality(高质量)
+negativePrompt = [所选风格的negative], [你自己填的负面词], low quality(低质量), blurry(模糊), deformed(变形), bad anatomy(解剖错误), watermark(水印), text(文字), signature(签名)
+resolution(分辨率) = [所选宽高比]; guidanceScale(引导系数) = [所选档位]; seed(种子) = [你填的种子]
+
+【风格预设】
+
+【📸 写实照片 (8K) (📸 Photorealistic (8K))】
+prompt(中文): 写实8K照片, 专业摄影, 85毫米镜头, 焦点锐利, 自然景深, RAW照片, 影棚灯光
+prompt(英文原文): photorealistic 8k photo, professional photography, 85mm lens, sharp focus, natural depth of field, RAW photo, studio lighting
+negative(中文): 卡通, 动漫, 绘画, 插画, 3D渲染, 塑料感皮肤, 低质量, 模糊
+negative(英文原文): cartoon, anime, drawing, illustration, 3d render, plastic skin, low quality, blurry
+
+【🎬 电影画面 (🎬 Cinematic Film)】
+prompt(中文): 电影剧照, 戏剧性灯光, 体积光线(上帝光束), 变形宽银幕镜头, 胶片颗粒, 调色处理, IMAX 70毫米胶片
+prompt(英文原文): cinematic movie still, dramatic lighting, volumetric god rays, anamorphic lens, film grain, color graded, IMAX 70mm
+negative(中文): 卡通, 动漫, 平淡光线, 低分辨率, 业余感, 过曝
+negative(英文原文): cartoon, anime, flat lighting, low res, amateur, overexposed
+
+【🎨 数字概念艺术 (🎨 Digital Concept Art)】
+prompt(中文): 精湛的数字绘画, 概念艺术, ArtStation热门作品, 精细的笔触, 丰富的氛围, 清晰的细节
+prompt(英文原文): masterful digital painting, concept art, trending on ArtStation, intricate brushwork, rich atmosphere, crisp details
+negative(中文): 低质量, 模糊照片, 色彩浑浊, 毁容变形, 业余感
+negative(英文原文): low quality, blurry photo, muddy colors, disfigured, amateur
+
+【🌃 赛博朋克 / 霓虹 (🌃 Cyberpunk / Neon)】
+prompt(中文): 赛博朋克美学, 发光的霓虹招牌, 雨湿地面反射, 未来都市, 合成波配色, 超精细细节
+prompt(英文原文): cyberpunk aesthetic, glowing neon signage, wet rain-slicked reflections, futuristic metropolis, synthwave color palette, hyper-detailed
+negative(中文): 色彩暗淡, 日光, 质朴乡村, 卡通, 模糊, 低分辨率
+negative(英文原文): dull colors, daylight, rustic, cartoon, blurry, low res
+
+【🧊 3D Octane渲染 (🧊 3D Octane Render)】
+prompt(中文): Octane三维渲染, 虚幻引擎5, 光线追踪, 全局光照, 次表面散射, 物理渲染, 影棚展示级
+prompt(英文原文): 3d octane render, Unreal Engine 5, ray tracing, global illumination, subsurface scattering, physically based rendering, studio showcase
+negative(中文): 二维, 平面, 草图, 手绘, 低多边形, 噪点, 模糊
+negative(英文原文): 2d, flat, sketch, hand drawn, low poly, noisy, blurry
+
+【🌸 动漫 / 插画 (🌸 Anime / Illustration)】
+prompt(中文): 高质量动漫插画, 鲜艳的赛璐璐上色, 新海诚式的光影, 富有表现力的构图, 清晰的线稿
+prompt(英文原文): high quality anime illustration, vibrant cel shading, Makoto Shinkai inspired lighting, expressive composition, crisp lineart
+negative(中文): 3D渲染, 写实照片, 丑陋, 解剖变形, 模糊
+negative(英文原文): 3d render, photorealistic, ugly, deformed anatomy, blurry
+
+【🚫 无风格 (纯原始输入) (🚫 No Style (Raw Input))】
+prompt(中文): 高质量, 细节锐利
+prompt(英文原文): high quality, sharp details
+negative(中文): 低质量, 模糊, 变形, 水印
+negative(英文原文): low quality, blurry, deformed, watermark
+
+【页面其他选项】
+宽高比(shape): 方形 1:1 = 512x512; 竖版 2:3 = 512x768; 横版 3:2 = 768x512; 超宽 21:9 = 896x384
+数量(numImages): 1 / 2(默认) / 3 / 4 / 6 / 8 张
+引导系数(Gscale): 4=创意, 7=均衡(默认), 10=严格, 14=超专注
+种子(seed): 填数字可复现结果, 留空随机。另有自定义负面词输入框。
+
+【页面示例提示词 (promptList 译文, 英文原文附后)】
+1. 午夜的现代东京街道, 鲜艳霓虹招牌点亮, 雨湿沥青反射着灯光, 电影感8K摄影
+2. 雄伟的古代巨龙栖息在雾气弥漫的火山山峰上, 金色日落, 史诗体积光, 概念艺术
+3. 独自凝望银河星云的宇航员, 透过空间站的全景舷窗, 超精细写实
+4. 温馨的北欧木屋, 暖琥珀色窗户, nestled于极光下的雪松森林中, 85毫米镜头
+5. 俯瞰宁静翠绿峡湾的未来极简建筑别墅, 黎明时分, 轻雾, 建筑文摘杂志摄影风
+6. 生物发光水晶洞穴, 青绿发光瀑布与漂浮的光粒, 魔法奇幻艺术
+英文原文:
+1. Modern Tokyo street at midnight illuminated with vibrant neon signs, wet asphalt rain reflections, cinematic 8k photography
+2. Majestic ancient dragon perched on a misty volcanic mountain peak during golden sunset, epic volumetric lighting, concept art
+3. Lone astronaut gazing at the glowing Milky Way nebula through a panoramic space station viewport, ultra-detailed photorealistic
+4. Cozy Nordic timber cabin with warm amber windows nestled in a snowy pine forest under the aurora borealis, 85mm lens
+5. Futuristic minimalist architectural villa overlooking a calm emerald fjord at dawn, soft fog, architectural digest photography
+6. Bioluminescent crystal cavern with glowing turquoise waterfalls and floating light particles, magical fantasy art
+
+【页面默认负面词 (negativeList)】中文: 模糊, 低质量, 变形, 解剖错误, 多余手指, 文字, 水印, 签名, 丑陋, 过饱和, 裁切
+英文原文: blurry, low quality, deformed, bad anatomy, extra fingers, text, watermark, signature, ugly, oversaturated, cropped
+
+============================================================
+第二部分: t2i-styles 框架风格库 (本段译前 20 条, 其余见续页)
+============================================================
+
+【绘画风动漫 (Painted Anime)】
+prompt(中文): [input.description], atey ghailan风格的艺术, pixiv上的绘画风动漫风格, kantoku风格的艺术, redjuice/necömi/rella/tiv 在 pixiv 联合创作的艺术风格, 《你的名字》动漫艺术风格, 杰作级数字绘画, 精美的光影与构图, 受 wlop 艺术风格启发, 8K, 锐利, 超精细, 高分辨率, 插画。总之，它是一幅绝对的世界级杰作绘画风动漫数字艺术。这是一幅令人赏心悦目的绘画风动漫数字艺术，细节无可挑剔，构图令人印象深刻。 ^2 绘画风动漫作品, [input.description], 世界级杰作, 精细细节, 令人叹为观止的作品, 绘画艺术风格, 高质量, 8K, 超精细, 高分辨率, 精美的构图与光影。总之，它是一幅绝对的世界级杰作绘画风动漫作品。这是一幅令人赏心悦目的绘画风动漫作品，细节无可挑剔，构图令人印象深刻。
+prompt(英文原文): [input.description], art in the style of atey ghailan, painterly anime style at pixiv, art in the style of kantoku, in art style of redjuice/necömi/rella/tiv pixiv collab, your name anime art style, masterpiece digital painting, exquisite lighting and composition, inspired by wlop art style, 8k, sharp, very detailed, high resolution, illustration.\n\nOverall, it's an absolute world-class masterpiece painterly anime-inspired digital art. It's an aesthetically pleasing painterly anime-inspired digital artwork with impeccable attention to detail and impressive composition. ^2 painterly anime artwork, [input.description], world-class masterpiece, fine details, breathtaking artwork, painterly art style, high quality, 8k, very detailed, high resolution, exquisite composition and lighting.\n\nOverall, it's an absolute world-class masterpiece painterly anime artwork. It's an aesthetically pleasing painterly anime artwork with impeccable attention to detail and impressive composition.
+negative(中文): 透传你自己填写的负面词 (原文占位符 [input.negative || ""], 无专属负面词)
+negative(英文原文): [input.negative || ""]
+
+【生活照片 (Casual Photo)】
+prompt(中文): 一张随意的真实生活照片。关于[input.description]的一张随意照片(注: 原文会把description里的realistic替换为actual)。这是一张随意照片。总之，它是一张真实的生活照片。
+prompt(英文原文): A casual real-life photograph. A casual photo of [input.description.replace(/\b(realistic)\b/i, "actual")]. It's a casual photo. Overall it's an actual real-life photograph.
+negative(中文): 透传你自己填写的负面词 (原文占位符 [input.negative || ""], 无专属负面词)
+negative(英文原文): [input.negative || ""]
+
+【电影风 (Cinematic)】
+prompt(中文): [input.description], 电影镜头, 动态光影, 75毫米, 特艺彩色(Technicolor), 泛光银幕(Panavision), 宽银幕, 焦点锐利, 精细细节, 8K, HDR, 写实主义, 真实感, 关键视觉画面, 电影剧照, 电影调色, 景深。总之，它是一幅绝对的世界级杰作电影级杰作。这是一幅令人赏心悦目的电影级杰作，细节无可挑剔，构图令人印象深刻。
+prompt(英文原文): [input.description], cinematic shot, dynamic lighting, 75mm, Technicolor, Panavision, cinemascope, sharp focus, fine details, 8k, HDR, realism, realistic, key visual, film still, cinematic color grading, depth of field.\n\nOverall, it's an absolute world-class cinematic masterpiece. It's an aesthetically pleasing cinematic shot with impeccable attention to detail and impressive composition.
+negative(中文): 透传你自己填写的负面词 (原文占位符 [input.negative || ""], 无专属负面词)
+negative(英文原文): [input.negative || ""]
+
+【数字绘画 (Digital Painting)】
+prompt(中文): [input.description], 令人叹为观止的数字艺术, ArtStation热门, atey ghailan风格, greg rutkowski风格, greg tocchini风格, james gilleard风格, 8K, 高分辨率, 最佳质量。总之，它是一幅绝对的世界级杰作数字绘画杰作。这是一幅令人赏心悦目的数字绘画杰作，细节无可挑剔，构图令人印象深刻。
+prompt(英文原文): [input.description], breathtaking digital art, trending on artstation, in the style of atey ghailan, in the style of greg rutkowski, in the style of greg tocchini, in the style of james gilleard, 8k, high resolution, best quality.\n\nOverall, it's an absolute world-class masterpiece digital painting. It's an aesthetically pleasing digital painting with impeccable attention to detail and impressive composition.
+negative(中文): 透传你自己填写的负面词 (原文占位符 [input.negative || ""], 无专属负面词)
+negative(英文原文): [input.negative || ""]
+
+【概念艺术 (Concept Art)】
+prompt(中文): [input.description], 概念艺术, 数字艺术, 插画, 受 wlop 风格启发, 8K, 精细细节, 锐利, 超精细, 高分辨率, 世界级杰作。总之，它是一幅绝对的世界级杰作概念艺术杰作。这是一幅令人赏心悦目的概念艺术杰作，细节无可挑剔，构图令人印象深刻。3D卡通迪士尼角色肖像渲染。[input.description], 虚化背景光斑, 4K, 超精细, 皮克斯渲染, CGI动画, 迪士尼, 可爱的大圆反光眼睛, 景深, 电影感画面, 迪士尼写实风, 细微细节, 皮克斯短片级的精彩画面, 精细细节, 特写, 焦点锐利, HDR, 迪士尼风Octane渲染, 极佳构图, 出色的光影与细节, [input.description]。总之，它是一幅绝对的世界级杰作3D迪士尼风格角色。这是一幅令人赏心悦目的3D迪士尼风格角色，细节无可挑剔，构图令人印象深刻。2D卡通迪士尼角色数字艺术: [input.description]。出色的线条, 经典2D迪士尼风格艺术, 受 Glen Keane 和 Aaron Blaise 风格启发, 迪士尼风格的脸, ArtStation热门, [input.description]的迪士尼风格版本。总之，它是一幅绝对的世界级杰作2D迪士尼风格角色。这是一幅令人赏心悦目的2D迪士尼风格角色，细节无可挑剔，构图令人印象深刻。
+prompt(英文原文): [input.description], concept art, digital art, illustration, inspired by wlop style, 8k, fine details, sharp, very detailed, high resolution, world-class masterpiece.\n\nOverall, it's absolute world-class masterpiece concept art. It's an aesthetically pleasing concept art with impeccable attention to detail and impressive composition. 3D cartoon Disney character portrait render. [input.description], bokeh, 4k, highly detailed, Pixar render, CGI Animation, Disney, cute big circular reflective eyes, dof, cinematic film, Disney realism, subtle details, breathtaking Pixar short, fine details, close up, sharp focus, HDR, Disney-style octane render, incredible composition, superb lighting and detail, [input.description].\n\nOverall, it's an absolute world-class masterpiece 3D Disney-inspired Character. It's an aesthetically pleasing 3D Disney-inspired piece with impeccable attention to detail and impressive composition. 2D cartoon Disney character digital art of [input.description]. superb linework, classic 2D Disney style art, inspired in the style of the art styles of Glen Keane and Aaron Blaise, Disney-style character concept with a Disney-style face, trending on artstation, Disney-style version of [input.description].\n\nOverall, it's an absolute world-class masterpiece 2D Disney-inspired Character. It's an aesthetically pleasing 2D Disney-inspired piece with impeccable attention to detail and impressive composition.
+negative(中文): 透传你自己填写的负面词 (原文占位符 [input.negative || ""], 无专属负面词)
+negative(英文原文): [input.negative || ""]
+
+【迪士尼铅笔草图 (Disney Sketch)】
+prompt(中文): Glen Keane 风格的角色概念艺术: [input.description]的黑白铅笔草图。Glen Keane风格的粗铅笔草图, 粗铅笔速写, 特写, 松散的迪士尼风格角色概念速写, 好看的速写铅笔笔触, 迪士尼角色设计草图, 铅笔纹理, [input.description]的概念艺术铅笔草图, Glen Keane风格。总之，它是一幅绝对的世界级杰作富有魅力且构图精美的迪士尼风格草图。这是一幅令人赏心悦目的富有魅力且构图精美的迪士尼风格草图，细节无可挑剔，构图令人印象深刻。
+prompt(英文原文): Glen Keane character concept art black and white pencil sketch of [input.description]. rough pencil sketch in the style of Glen Keane, rough pencil sketch, close up, loose Disney-style character concept art sketch, nice sketchy pencil strokes, Disney character design sketch, pencil texture, a concept art pencil sketch of [input.description], in the style of Glen Keane.\n\nOverall, it's an charmingly aesthetic and well-composed Disney-style sketch.
+negative(中文): 透传你自己填写的负面词 (原文占位符 [input.negative || ""], 无专属负面词)
+negative(英文原文): [input.negative || ""]
+
+【概念草图 (Concept Sketch)】
+prompt(中文): 黑白技术图纸, 展示[input.description], 标注细节, 世界级杰作黑白风格, 铅笔笔触, 带标注的技术概念艺术速写, 铅笔纹理。总之，它是一幅绝对的世界级杰作富有魅力且构图精美的概念草图。这是一幅令人赏心悦目的富有魅力且构图精美的概念草图，细节无可挑剔，构图令人印象深刻。
+prompt(英文原文): black and white technical drawing showcasing {a} [input.description], annotation details, world-class masterpiece black and white, pencil strokes, annotated technical concept art sketch, pencil texture.\n\nOverall, it's a charmingly aesthetic and well-composed concept sketch.
+negative(中文): 透传你自己填写的负面词 (原文占位符 [input.negative || ""], 无专属负面词)
+negative(英文原文): [input.negative || ""]
+
+【绘画风 (Painterly)】
+prompt(中文): [input.description], 绘画风数字绘画, Ilya Kuvshinov 绘画笔触风格的数字绘画, Ilya Kuvshinov风格, 世界级绘画杰作。总之，它是一幅绝对的世界级杰作绘画风数字杰作。这是一幅令人赏心悦目的绘画风数字杰作，细节无可挑剔，构图令人印象深刻。
+prompt(英文原文): painterly digital painting, [input.description], digital painting in the style of Ilya Kuvshinov with painterly brush strokes, in the style of Ilya Kuvshinov, world-class painterly masterpiece.\n\nOverall, it's an absolute world-class masterpiece painterly digital painting. It's an aesthetically pleasing painterly digital painting with impeccable attention to detail and impressive composition.
+negative(中文): 透传你自己填写的负面词 (原文占位符 [input.negative || ""], 无专属负面词)
+negative(英文原文): [input.negative || ""]
+
+【油画 (Oil Painting)】
+prompt(中文): 令人叹为观止的阿普里玛油画(alla prima直接画法), [input.description], 特写, 阿普里玛风格, 亚麻布上的油画, 绘画风布面油画, 绘画风格, 精美的构图与光影, 现代绘画杰作, alexi zaitsev风格, 获奖的绘画风阿普里玛油画。总之，它是一幅绝对的世界级杰作油画杰作。这是一幅令人赏心悦目的油画杰作，细节无可挑剔，构图令人印象深刻。
+prompt(英文原文): breathtaking alla prima oil painting, [input.description], close up, alla prima style, oil on linen, painterly oil on canvas, painterly style, exquisite composition and lighting, modern painterly masterpiece, in the style of alexi zaitsev, award-winning painterly alla prima oil painting.\n\nOverall, it's an absolute world-class masterpiece oil painting. It's an aesthetically pleasing oil painting with impeccable attention to detail and impressive composition.
+negative(中文): 透传你自己填写的负面词 (原文占位符 [input.negative || ""], 无专属负面词)
+negative(英文原文): [input.negative || ""]
+
+【油画·写实风 (Oil Painting - Realism)】
+prompt(中文): 令人叹为观止的油画, [input.description], 写实主义油画, charlie bowater风格, 精细细节, wlop风格, ArtStation热门, 超精细。总之，它是一幅绝对的世界级杰作写实主义油画杰作。这是一幅令人赏心悦目的写实主义油画杰作，细节无可挑剔，构图令人印象深刻。
+prompt(英文原文): breathtaking oil painting, [input.description], photorealistic oil painting, in the style of charlie bowater, fine details, in the style of wlop, trending on artstation, very detailed.\n\nOverall, it's an absolute world-class masterpiece realism oil painting. It's an aesthetically pleasing realism oil painting with impeccable attention to detail and impressive composition.
+negative(中文): 透传你自己填写的负面词 (原文占位符 [input.negative || ""], 无专属负面词)
+negative(英文原文): [input.negative || ""]
+
+【古典油画 (Oil Painting - Old)】
+prompt(中文): [input.description], Jean-François Millet(米勒) 与 Gustave Courbet(库尔贝) 与 Jules Breton(布雷顿) 风格的油画
+prompt(英文原文): [input.description], Oil painting in the style of Jean-François Millet and Gustave Courbet and Jules Breton
+negative(中文): 透传你自己填写的负面词 (原文占位符 [input.negative || ""], 无专属负面词)
+negative(英文原文): [input.negative || ""]
+
+【70年代浆糊杂志油画 (Oil Painting - 70s Pulp)】
+prompt(中文): 1970年代复古通俗杂志艺术, 超写实, 完全修复, 精美的光影与构图, 打磨精致, 杰作, 复古通俗杂志艺术, Earle K. Bergey风格, Kelly Freas风格, Alex Schomburg风格, H. J. Ward风格, 光泽通俗杂志艺术, 《Amazing Stories》《Weird Tales》杂志风, 8K, 高分辨率, 最佳质量, 超写实, Mattias Adolfsson风格, 细致的风格化, [input.description], 超写实, wlop风格, 精美的光影与构图, 打磨精致, 世界级杰作, 数字增强, 令人叹为观止的镜头, 细微细节, 卓越质量, Kuvshinov风格的艺术, Kuvshinov风格, 细致的风格化。总之，它是一幅绝对的世界级杰作修复后的1970年代复古通俗杂志艺术。这是一幅令人赏心悦目的修复后的1970年代复古通俗杂志艺术，细节无可挑剔，构图令人印象深刻。对比与色彩平衡完美, 几乎达到照片写实。
+prompt(英文原文): 1970s vintage pulp art, ultra realistic, fully restored, exquisite lighting and composition, polished, masterpiece, vintage pulp art, in the style of Earle K. Bergey, in the style of Kelly Freas, in the style of Alex Schomburg, in the style of H. J. Ward, glossy pulp art, Amazing Stories, Weird Tales, 8k, high resolution, best quality, hyper-realistic, Mattias Adolfsson style, detailed stylization, [input.description], ultra realistic, wlop-style, exquisite lighting and composition, polished, world-class masterpiece, digitally enhanced, breathtaking shot, subtle details, superb quality, art in the style of Kuvshinov, Kuvshinov style, detailed stylization.\n\nOverall, it's an absolute world-class masterpiece artwork. It's an aesthetically pleasing restored 1970s vintage pulp art with impeccable attention to detail and impressive composition. It has perfect contrast and color balance. Almost photorealism.
+negative(中文): 透传你自己填写的负面词 (原文占位符 [input.negative || ""], 无专属负面词)
+negative(英文原文): [input.negative || ""], scratches, faded, washed out, grainy, dirty
+
+【专业照片 (Professional Photo)】
+prompt(中文): [input.description], {锐利|柔和}焦点, 景深, 8K照片, HDR, 专业布光, 使用佳能EOS R5拍摄, 单反相机, 75毫米镜头
+prompt(英文原文): [input.description], {sharp|soft} focus, depth of field, 8k photo, HDR, professional lighting, taken with Canon EOS R5, DSLR, 75mm lens
+negative(中文): 透传你自己填写的负面词 (原文占位符 [input.negative || ""], 无专属负面词)
+negative(英文原文): [input.negative || ""]
+
+【动漫 (Anime)】
+prompt(中文): [input.description]的动漫艺术, 世界级杰作, 4K, 最佳质量, 动漫艺术。总之，它是一幅绝对的世界级杰作动漫艺术。这是一幅令人赏心悦目的动漫艺术，细节无可挑剔，构图令人印象深刻。
+prompt(英文原文): anime art of [input.description], world-class masterpiece, 4k, best quality, anime art.\n\nOverall, it's an absolute world-class masterpiece anime-inspired artwork. It's an aesthetically pleasing anime art with impeccable attention to detail and beautiful composition.
+negative(中文): 透传你自己填写的负面词 (原文占位符 [input.negative || ""], 无专属负面词)
+negative(英文原文): [input.negative || ""]
+
+【手绘动漫 (Drawn Anime)】
+prompt(中文): 线条完美干净的动漫风插画, 关于[input.description]的插画, 动漫绘画/艺术, 大胆的线条, 插画, 赛璐璐上色, 动漫风数字插画。它是一幅受动漫启发的2D风动漫插画。技艺高超的专业动漫插画, 看起来像动漫剧集的截图。线条干净, 手绘美感愉悦动人。总之，它是一幅世界级插画, 线条无瑕, 构图完美, 细节无可挑剔。
+prompt(英文原文): anime-style illustration with perfect clean lines, illustration of [input.description], anime drawing/art, bold linework, illustration, cel shaded, anime-style digital illustration. It's an anime-inspired 2D-style anime illustration. Aesthetic high-skill, professional anime illustration, which looks like a screencap from an anime series. It has clean line work and a pleasant, appealing drawn aesthetic style. Overall, it's a world-class illustration with flawless line work, perfect composition, and impeccable attention to detail.
+negative(中文): 透传你自己填写的负面词 (原文占位符 [input.negative || ""], 无专属负面词)
+negative(英文原文): [input.negative || ""]
+
+【动漫剧照 (Anime Screencap)】
+prompt(中文): 动漫剧照, [input.description]。它来自一部热门动漫的剧照。画面质量优美, 已重制, 质量极高, 美学水准很高, 制作价值极高, 技艺高超的杰作。画面构图与对比无可挑剔且优美。它是一幅精美的动漫剧照风格图像。
+prompt(英文原文): Anime screencap, [input.description]. It's an anime screencap from a popular anime. Beautiful visual quality, remastered, extremely high quality, very aesthetic, high production value, high-skill masterpiece. The image shows impeccable and beautiful composition and contrast. It's an exquisite anime screencap style image.
+negative(中文): 透传你自己填写的负面词 (原文占位符 [input.negative || ""], 无专属负面词)
+negative(英文原文): [input.negative || ""], faded, washed out, low quality
+
+【可爱动漫 (Cute Anime)】
+prompt(中文): 可爱, 萌, kawaii, [input.description], 可爱的萌系动漫角色肖像, 可爱, pixiv精选, kawaii萌系杰作, 可爱到爆, 超精细, 超级可爱。总之，它是一幅绝对的世界级杰作动漫艺术。这是一幅令人赏心悦目的动漫艺术，细节无可挑剔，构图令人印象深刻。
+prompt(英文原文): adorable, cute, kawaii, [input.description], cute moe anime character portrait, adorable, featured on pixiv, kawaii moé masterpiece, cuteness overload, very detailed, sooooo adorable.\n\nOverall, it's an absolute world-class masterpiece anime-inspired artwork. It's an aesthetically pleasing anime art with impeccable attention to detail and beautiful composition.
+negative(中文): 透传你自己填写的负面词 (原文占位符 [input.negative || ""], 无专属负面词)
+negative(英文原文): [input.negative || ""]
+
+【柔和动漫 (Soft Anime)】
+prompt(中文): [input.description], 光影柔和的动漫杰作, 温和精细的风格, 超精细, pixiv, 动漫艺术, 4K, 《你的名字》式艺术, 《言叶之庭》风格的艺术, 高质量。总之，它是一幅绝对的世界级杰作柔和优美的动漫艺术。这是一幅令人赏心悦目的柔和优美的动漫艺术，细节无可挑剔，构图令人印象深刻。
+prompt(英文原文): [input.description], anime masterpiece with soft lighting, gentle intricate style, highly detailed, pixiv, anime art, 4k, art from your name anime, garden of words style art, high quality.\n\nOverall, it's an absolute world-class masterpiece soft beautiful anime-inspired artwork. It's an aesthetically pleasing, soft, beautiful anime art with impeccable attention to detail and beautiful composition.
+negative(中文): 透传你自己填写的负面词 (原文占位符 [input.negative || ""], 无专属负面词)
+negative(英文原文): [input.negative || ""]
+
+【奇幻绘画 (Fantasy Painting)】
+prompt(中文): [input.description], 龙与地下城(D&D)风格, 奇幻, 超精细, 数字绘画, ArtStation, 焦点锐利, 奇幻艺术, 插画, 8K, greg rutkowski风格。它是一幅绝对的世界级杰作。细节无可挑剔, 构图令人印象深刻。
+prompt(英文原文): [input.description], d&d, fantasy, highly detailed, digital painting, artstation, sharp focus, fantasy art, illustration, 8k, in the style of greg rutkowski. It's an absolute world-class masterpiece artwork. It's an aesthetically pleasing artwork with impeccable attention to detail and impressive composition.
+negative(中文): 透传你自己填写的负面词 (原文占位符 [input.negative || ""], 无专属负面词)
+negative(英文原文): [input.negative || ""]
+
+【奇幻风景 (Fantasy Landscape)】
+prompt(中文): [input.description], 奇幻哑光绘画(matte painting), 绝对杰作, 细节丰富的哑光绘画, andreas rocha 和 greg rutkowski 风格, Brothers Hildebrandt(希尔德布兰特兄弟)风格, 卓越构图, 生动的奇幻艺术, 令人叹为观止的奇幻杰作。它是一幅绝对的世界级杰作。细节无可挑剔, 构图令人印象深刻。
+prompt(英文原文): [input.description], fantasy matte painting, absolute masterpiece, detailed matte painting in the style of andreas rocha and greg rutkowski, in the style of Brothers Hildebrandt, superb composition, vivid fantasy art, breathtaking fantasy masterpiece. It's an absolute world-class masterpiece artwork. It's an aesthetically pleasing artwork with impeccable attention to detail and impressive composition.
+negative(中文): 透传你自己填写的负面词 (原文占位符 [input.negative || ""], 无专属负面词)
+negative(英文原文): [input.negative || ""]
+
+【奇幻肖像】
+prompt(中文): [input.description], 龙与地下城(D&D)风格, 奇幻, 超精细, 数字绘画, ArtStation, 焦点锐利, 奇幻艺术, 角色艺术, 插画, 8K, artgerm 和 greg rutkowski 风格的艺术。它是一幅绝对的世界级杰作。细节无可挑剔, 构图令人印象深刻。
+prompt(英文原文): [input.description], d&d, fantasy, highly detailed, digital painting, artstation, sharp focus, fantasy art, character art, illustration, 8k, art in the style of artgerm and greg rutkowski. It's an absolute world-class masterpiece artwork. It's an aesthetically pleasing artwork with impeccable attention to detail and impressive composition.
+negative(中文): 透传你自己填写的负面词 (原文占位符 [input.negative || ""], 无专属负面词)
+negative(英文原文): [input.negative || ""]
+
+【吉卜力风格】
+prompt(中文): 吉卜力风格的作品: [input.description], 吉卜力风格的艺术电影剧照, 锐利, 超精细, 高分辨率, 受 Hayao Miyazaki(宫崎骏)风格启发, 动漫, 《千与千寻》电影剧照。采用《魔女宅急便》的风格, 类似《幽灵公主》的美术风格, 美学上类似《龙猫》的艺术风格。总之，它是一幅绝对的世界级杰作吉卜力风格杰作。这是一幅令人赏心悦目的吉卜力风格杰作，细节无可挑剔，构图令人印象深刻。50年代搪瓷招牌: [input.description], 50年代广告搪瓷招牌, 杰作, 正宗复古搪瓷招牌
+prompt(英文原文): Studio Ghibli style artwork of [input.description], Studio Ghibli style art film still, sharp, very detailed, high resolution, inspired by the style of Hayao Miyazaki, anime, film still from Spirited Away. In the style of Kiki Delivery Service, with a similar art style to Princess Mononoke. Aesthetically similar to My Neighbor Totoro's art style.\n\nOverall, it's an absolute world-class masterpiece Studio Ghibli-inspired artwork. It's an aesthetically pleasing classic Studio Ghibli style artwork with impeccable attention to detail and impressive composition. 50s enamel sign of [input.description], 50s advert enamel sign, masterpiece, authentic vintage enamel sign
+negative(中文): 透传你自己填写的负面词 (原文占位符 [input.negative || ""], 无专属负面词)
+negative(英文原文): [input.negative || ""]
+
+【复古漫画】
+prompt(中文): [input.description]的漫画书风格艺术, 绘画, Dave Stevens风格, Adam Hughes风格, 1940年代、1950年代, 手绘, 彩色, 高分辨率, 最佳质量, 特写
+prompt(英文原文): comic book style art of [input.description], drawing, in the style of Dave Stevens, in the style of Adam Hughes, 1940's, 1950's, hand-drawn, color, high resolution, best quality, closeup
+negative(中文): 透传你自己填写的负面词 (原文占位符 [input.negative || ""], 无专属负面词)
+negative(英文原文): [input.negative || ""]
+
+【法式漫画】
+prompt(中文): 关于[input.description]的法式彩色漫画, bande dessinée(法式连环画), 法式漫画分镜, 杰作, 令人叹为观止的构图, 精细, 细节丰富, 最佳质量
+prompt(英文原文): franco-belgian color comic about [input.description], bande dessinée, franco-belgian comic panel, masterpiece, breathtaking composition, intricate, detailed, best quality
+negative(中文): 透传你自己填写的负面词 (原文占位符 [input.negative || ""], 无专属负面词)
+negative(英文原文): [input.negative || ""]
+
+【丁丁漫画风】
+prompt(中文): Hergé(埃尔热)风格的彩色漫画分镜: 关于[input.description], Hergé风格, 丁丁风格, 法式漫画分镜, 法式漫画风格, 杰作, 高分辨率Hergé风格
+prompt(英文原文): color comic panel in the style of Hergé about [input.description], in the style of Hergé, tintin style, french comic panel, franco-belgian style, masterpiece, high-resolution Hergé style
+negative(中文): 透传你自己填写的负面词 (原文占位符 [input.negative || ""], 无专属负面词)
+negative(英文原文): [input.negative || ""]
+
+【中世纪手抄本】
+prompt(中文): [input.description]的中世纪手抄本插图, 中世纪手抄本艺术, 杰作级中世纪彩色插画, 16世纪, 8K高分辨率扫描的16世纪手抄本绘画, 细节丰富的中世纪杰作。
+prompt(英文原文): medieval illuminated manuscript picture of [input.description], medieval illuminated manuscript art, masterpiece medieval color illustration, 16th century, 8k high-resolution scan of 16th century illuminated manuscript painting, detailed medieval masterpiece.
+negative(中文): 透传你自己填写的负面词 (原文占位符 [input.negative || ""], 无专属负面词)
+negative(英文原文): [input.negative || ""]
+
+【像素艺术】
+prompt(中文): [描述较长时自动加 (pixel art), ][input.description], 最佳像素艺术, Neo-Geo 图形风格, 复古怀旧杰作, 128px, 16位像素艺术[描述很短时加 of +描述], 2D像素艺术风格, 冒险游戏像素艺术, 受《hyper light drifter(超光漂移)》艺术风格启发, 精湛的抖动点阵(dithering), 卓越构图, 美丽的配色, 精美的像素细节
+prompt(英文原文): [input.description.length > 40 ? "(pixel art), " : ""][input.description], best pixel art, neo-geo graphical style, retro nostalgic masterpiece, 128px, 16-bit pixel art [input.description.length < 10 ? "of "+input.description : ""], 2D pixel art style, adventure game pixel art, inspired by the art style of hyper light drifter, masterful dithering, superb composition, beautiful palette, exquisite pixel detail
+negative(中文): 透传你自己填写的负面词 (原文占位符 [input.negative || ""], 无专属负面词)
+negative(英文原文): [input.negative || ""]
+
+【福瑞·油画风】
+prompt(中文): [input.description], 清晰鲜艳、细节柔和的绘画风数字艺术, 体积光, 自然光, 真实光影, 鲜艳的色彩, 清晰的油画, 绘画写实主义, 景深, 细微柔和的细节, 生动, 新鲜, 抢眼, chunie风格, darkgem风格, honovy风格, 受 zaush 启发, 受 anhes 启发, 受 puinkey 启发, caraid风格, dagasi风格, 受 taranfiddler 启发, atey ghailan风格, MilletGustave风格, Curbet(库尔贝)风格, 受 Charlie Bowater 风格启发, lol艺术。总之，它是一幅绝对的世界级杰作绘画风杰作。这是一幅令人赏心悦目的绘画风杰作，细节无可挑剔，构图令人印象深刻。
+prompt(英文原文): [input.description], crisp vibrant detailed soft painterly digital art, volumetric lighting, natural lighting, realistic lighting, vibrant colors, crisp oil painting, painterly realism, depth of field, subtle soft details, vivid, fresh, striking, in the style of chunie, in the style of darkgem, in the style of honovy, inspired by zaush, inspired by anhes, inspired by puinkey, in the style of caraid, in the style of dagasi, inspired by taranfiddler, in the style of atey ghailan, in the style of MilletGustave, in the style of Curbet, inspired by Charlie Bowater style, lol art.\n\nOverall, it's a world-class painterly masterpiece. It's aesthetically pleasing digitial art with impeccable attention to detail and impressive composition.
+negative(中文): 透传你自己填写的负面词 (原文占位符 [input.negative || ""], 无专属负面词)
+negative(英文原文): [input.negative || ""]
+
+【福瑞·电影风】
+prompt(中文): [input.description], 电影镜头, 动态光影, 75毫米, 特艺彩色, 泛光银幕, 宽银幕, 焦点锐利, 精细细节, 8K, HDR, 写实主义, 真实感, 关键视觉画面, 电影剧照, 电影调色, 景深。总之，它是一幅绝对的世界级杰作杰作。这是一幅令人赏心悦目的杰作，细节无可挑剔，构图令人印象深刻。
+prompt(英文原文): [input.description], cinematic shot, dynamic lighting, 75mm, Technicolor, Panavision, cinemascope, sharp focus, fine details, 8k, HDR, realism, realistic, key visual, film still, cinematic color grading, depth of field.\n\nOverall, it's an absolute world-class masterpiece. It's an aesthetically pleasing image with impeccable attention to detail and impressive composition.
+negative(中文): 透传你自己填写的负面词 (原文占位符 [input.negative || ""], 无专属负面词)
+negative(英文原文): [input.negative || ""]
+
+【福瑞·绘画风】
+prompt(中文): 拟人化动物角色[input.description]的数字艺术, 杰作, 4K, 精细细节。它是一幅绝对的世界级杰作。总之，它是一幅绝对的世界级杰作作品。这是一幅令人赏心悦目的作品，细节无可挑剔，构图令人印象深刻。
+prompt(英文原文): anthro [input.description] digital art, masterpiece, 4k, fine details. It's an absolute world-class masterpiece artwork.\n\nOverall, it's an aesthetically pleasing artwork with impeccable attention to detail and impressive composition.
+negative(中文): 透传你自己填写的负面词 (原文占位符 [input.negative || ""], 无专属负面词)
+negative(英文原文): [input.negative || ""]
+
+【福瑞·手绘风】
+prompt(中文): 拟人化动物角色[input.description]的插画, 手绘, 大胆线条, 拟人角色插画, 赛璐璐上色, 4K, 精细细节, 杰作。它是一幅绝对的世界级杰作。总之，它是一幅绝对的世界级杰作作品。这是一幅令人赏心悦目的作品，细节无可挑剔，构图令人印象深刻。
+prompt(英文原文): anthro [input.description] illustration, hand-drawn, bold linework, anthro illustration, cel shaded, 4k, fine details, masterpiece.\n\nOverall, it's an absolute world-class masterpiece artwork. It's an aesthetically pleasing artwork with impeccable attention to detail and impressive composition.
+negative(中文): 透传你自己填写的负面词 (原文占位符 [input.negative || ""], 无专属负面词)
+negative(英文原文): [input.negative || ""]
+
+【可爱手办】
+prompt(中文): [input.description], 手办, 现代迪士尼风格, Octane渲染, chibi( Q版)杰作[input.description]卡通3D表情符号概念渲染, 特写, 正面朝向, 哑光质感, 3D表情符号渲染, 应用图标, 简洁设计, 全新iOS 18.4风格的[input.description]表情渲染, 简单背景, 居中, 世界级杰作级艺术品, 清晰渲染, 焦点锐利, 魅力十足的设计, 4K, 柔和光影, 杰作级表情风格手办3D渲染, 纯白背景
+prompt(英文原文): [input.description], figurine, modern Disney style, octane render, chibi masterpiece [input.description] cartoon 3D emoji concept render, close-up, facing forward, matte finish, 3D emoji render, app icon, simple design, new iOS 18.4 style [input.description] emoji render, simple background, centered, world-class masterpiece work of art, crisp render, sharp focus, charmingly aesthetic design, 4k, soft lighting, masterpiece emoji-style figurine 3D render, pure white background
+negative(中文): 透传你自己填写的负面词 (原文占位符 [input.negative || ""], 无专属负面词)
+negative(英文原文): [input.negative || ""]
+
+【插画】
+prompt(中文): 关于[input.description]的令人叹为观止的插画, 插画, 杰作, 令人叹为观止的插画。总之，它是一幅绝对的世界级杰作插画杰作。这是一幅令人赏心悦目的插画杰作，细节无可挑剔，构图令人印象深刻。
+prompt(英文原文): breathtaking illustration of [input.description], illustration, masterpiece, breathtaking illustration.\n\nOverall, it's an absolute world-class masterpiece illustration. It's an aesthetically pleasing illustration with impeccable attention to detail and impressive composition.
+negative(中文): 透传你自己填写的负面词 (原文占位符 [input.negative || ""], 无专属负面词)
+negative(英文原文): [input.negative || ""]
+
+【可爱插画】
+prompt(中文): 一幅可爱卡通, 内容为[input.description], 柔和、可爱、极简的网络漫画风插画。线条略显大胆但温和, 线条干净, 略有变化。色彩柔和、扁平, 带粉彩色调。除了内侧的轻微阴影或简单高光外没有阴影。背景为纯白或带浅淡色彩水洗纹理。整体场景如 Liz Climo 漫画的一页般温暖治愈。构图居中, 角色周围留白, 通过纯真温暖的网络漫画风格唤起真切的暖意。总之，它是一幅绝对的世界级杰作美学杰作。这是一幅令人赏心悦目的美学杰作，细节无可挑剔，构图令人印象深刻。
+prompt(英文原文): A cute cartoon showing [input.description], in a soft, cute, minimalist, webcomic-style illustration. Line art is somewhat bold but gentle, with clean lines, and subtle variation. Colors are soft, flat, with gentle pastel tones. No shading except for light inner shadows or simple highlights. The background is plain white or contains a light wash of color with subtle textured style. The overall scene is wholesome and endearing like a page from a Liz Climo comic. Composition is centered with space around the character, evoking authentic warmth through the wholesome, soft, web comic style.\n\nIt's an aesthetically pleasing masterpiece, showing high skill in evoking an authentic and beautifully minimalist style.
+negative(中文): 透传你自己填写的负面词 (原文占位符 [input.negative || ""], 无专属负面词)
+negative(英文原文): [input.negative || ""]
+
+【扁平插画】
+prompt(中文): [input.description], 插画, 扁平, 二维, 矢量艺术, 杰作, 由Adobe Illustrator制作, Behance竞赛获奖作品, dribbble热门, 4K, 高分辨率, 线条清晰。总之，它是一幅绝对的世界级杰作扁平风插画杰作。这是一幅令人赏心悦目的扁平风插画杰作，细节无可挑剔，构图令人印象深刻。
+prompt(英文原文): [input.description], illustration, flat, 2D, vector art, masterpiece, made with adobe illustrator, behance competition winner, trending on dribble, 4k, high resolution, crisp lines.\n\nOverall, it's an absolute world-class masterpiece flat-style illustration. It's an aesthetically pleasing flat-style illustration with impeccable attention to detail and impressive composition.
+negative(中文): 透传你自己填写的负面词 (原文占位符 [input.negative || ""], 无专属负面词)
+negative(英文原文): [input.negative || ""]
+
+【水彩】
+prompt(中文): [input.description], (水彩), 高分辨率, 精细细节, 4K, 壁纸, 概念艺术, 纹理纸上的水彩。总之，它是一幅绝对的世界级杰作水彩杰作。这是一幅令人赏心悦目的水彩杰作，细节无可挑剔，构图令人印象深刻。【后续段落为年代照片变体, 按原文依次拼接】[input.description], 90年代家庭录像, 怀旧90年代照片, 用柯达一次性相机拍摄的著名复古80年代照片, [input.description], 带噪点照片, 带胶片颗粒的80年代照片, Kodacolor II 80年代照片带暗角, 复古, r/OldSchoolCool社区风, 带磨损与轻微折痕划伤的80年代照片, 复古彩色照片【同理70年代/1960年代/1950年代/1940年代/1930年代/1920年代照片各一段, 均为带胶片颗粒、暗角的年代复古照片】1920年代照片, 修复过的照片, {棕褐色调|黑白}, 历史档案照片
+prompt(英文原文): [input.description], (watercolor), high resolution, intricate details, 4k, wallpaper, concept art, watercolor on textured paper.\n\nOverall, it's an absolute world-class masterpiece watercolor artwork. It's an aesthetically pleasing watercolor artwork with impeccable attention to detail and impressive composition. [input.description], 90s home video, nostalgic 90s photo, taken with kodak disposable camera famous vintage 80s photo, [input.description], grainy photograph, 80s photo with film grain, Kodacolor II 80s photo with vignetting, retro, r/OldSchoolCool, 80s photo with wear and tear and minor creasing and scratches, vintage color photo famous vintage 70s photo, [input.description], grainy photograph, 1970s photo with film grain, 70s photo with vignetting, retro, r/OldSchoolCool, 70s photo, vintage photo famous vintage 60s photo, [input.description], grainy photograph, 1960s photo with film grain, 60s photo with vignetting, retro, r/OldSchoolCool, 60s photo, vintage photo famous vintage 50s photo, [input.description], grainy photograph, 1950s photo with film grain, 1950s photo with vignetting, retro, r/OldSchoolCool, 1950s photo, vintage photo famous vintage 1940s photo, [input.description], grainy photograph, 1940s photo with film grain, 1940s photo with vignetting, retro, r/OldSchoolCool, 1940s photo, vintage photo famous vintage 1930s photo, [input.description], grainy photograph, 1930s photo with film grain, 1930s photo with vignetting, retro, r/OldSchoolCool, 1930s photo, vintage photo famous vintage 1920s photo, [input.description], 1920s photo, restored photograph, {sepia|black and white}, historical archive photo
+negative(中文): 透传你自己填写的负面词 (原文占位符 [input.negative || ""], 无专属负面词)
+negative(英文原文): [input.negative || ""]
+
+【复古浆糊杂志艺术】
+prompt(中文): 1970年代复古通俗杂志艺术, [input.description], 复古通俗杂志艺术, Earle K. Bergey风格, Kelly Freas风格, Alex Schomburg风格, H. J. Ward风格, 光泽通俗杂志艺术, 《Amazing Stories》《Weird Tales》杂志风, 8K, 高分辨率, 最佳质量【后段拼接】[input.description], 1950年代信息广告风格, 精细线条, Paprika(千禧女演员)动漫风, 色差光晕, 二维绘画赛璐璐动画, 柔焦, 2D pixiv 1950年代风。【再后段拼接宝可梦3D变体】一张质量极高的宝可梦生物3D渲染图, [input.description], 8K渲染, 美丽的宝可梦数字艺术, 自创宝可梦(fakemon), 神秘生物, 杰作, 柔焦, 最佳质量, 高质量。光影完美柔和, 构图优美。它是即将上映的《宝可梦大电影(2026)》中令人印象深刻的CGI画面。总之，它是一幅绝对的世界级杰作3D渲染的宝可梦风生物。这是一幅令人赏心悦目的3D渲染的宝可梦风生物，细节无可挑剔，构图令人印象深刻。
+prompt(英文原文): 1970s vintage pulp art, [input.description], vintage pulp art, in the style of Earle K. Bergey, in the style of Kelly Freas, in the style of Alex Schomburg, in the style of H. J. Ward, glossy pulp art, Amazing Stories, Weird Tales, 8k, high resolution, best quality [input.description], 1950s infomercial style, delicate linework, paprika anime art style, chromatic aberration glow, 2d painted cel animation, soft focus, 2D pixiv 1950s An incredibly perfect high-quality 3D render of a pokemon creature, [input.description], [input.pokemonType ? input.pokemonType+", " : ""]8k render, beautiful pokemon digital art, fakemon, pokemon creature, cryptid, fakemon, masterpiece, soft focus, best quality, high quality. Perfect soft lighting, beautiful composition. It's an impressive CGI image from the upcoming Pokemon Movie \(2026\).\n\nOverall, it's an absolute world-class masterpiece 3D-rendered Pokemon-inspired creature. It's an aesthetically pleasing 3D Pokemon-inspired piece with impeccable attention to detail and impressive composition.
+negative(中文): 透传你自己填写的负面词 (原文占位符 [input.negative || ""], 无专属负面词)
+negative(英文原文): [input.negative || ""]
+
+【绘画风宝可梦】
+prompt(中文): 优美、质量极高的绘画风数字概念艺术, [input.description], 8K宝可梦数字绘画, piperdraws风格的精彩宝可梦生物艺术, Piper Thibodeau 风格的神祕生物创作, Naoki Saito(齐藤直树) 和 {Tokiya|Mitsuhiro Arita(有田满弘)} 风格, 构图卓越。总之，它是一幅绝对的世界级杰作绘画风宝可梦杰作。这是一幅令人赏心悦目的绘画风宝可梦杰作，细节无可挑剔，构图令人印象深刻。【后段拼接2D变体】[input.description], 宝可梦生物概念图, 卓越的线条艺术, 美丽的色彩与构图, 2D艺术风格, 美丽的宝可梦数字艺术, 自创宝可梦, Sowsow风格, 宝可梦生物, 神秘生物, 杰作, Yuu Nishida风格, 4K。宝可梦风生物居于这幅动漫风2D图像中央。来自即将上映的《宝可梦大电影(2026)》, 经典2D宝可梦美术风格。总之，它是一幅绝对的世界级杰作2D宝可梦风杰作。这是一幅令人赏心悦目的2D宝可梦风杰作，细节无可挑剔，构图令人印象深刻。线条干净完美, 无可挑剔的干净2D动漫风。
+prompt(英文原文): Beautiful, very high-quality painterly digital concept art, [input.description], [input.pokemonType ? input.pokemonType+", " : ""]8k digital painting of a pokemon, amazing pokemon creature art in the style of piperdraws, cryptid creations in the style of Piper Thibodeau, in the style of Naoki Saito and {Tokiya|Mitsuhiro Arita}, incredible composition.\n\nOverall, it's an absolute world-class masterpiece painterly Pokemon-inspired artwork. It's an aesthetically pleasing painterly Pokemon-inspired artwork with impeccable attention to detail and impressive composition. [input.description], [input.pokemonType ? input.pokemonType+", " : ""]pokemon creature concept, superb line art, beautiful colors and composition, 2D art style, beautiful pokemon digital art, fakemon, in the style of Sowsow, pokemon creature, cryptid, fakemon, masterpiece, in the style of Yuu Nishida, 4k. The Pokémon-like creature is centered within this anime-style 2D image. It's from the upcoming Pokemon Movie \(2026\) which has the classic 2D Pokemon art style.\n\nOverall, it's an absolute world-class masterpiece 2D Pokemon-inspired artwork. It's an aesthetically pleasing 2D Pokemon-inspired artwork with impeccable attention to detail and impressive composition. Clean, perfect linework, impeccable clean 2D anime-inspired art style.
+negative(中文): 透传你自己填写的负面词 (原文占位符 [input.negative || ""], 无专属负面词)
+negative(英文原文): [input.negative || ""]
+
+【复古动漫】
+prompt(中文): [input.description], 1990年代动漫, 复古动漫, 90年代动漫风, hajime sorayama风格, greg tocchini风格, 动漫杰作, pixiv, Akira(阿基拉)风艺术, Akira风动漫艺术, 4K, 高质量。总之，它是一幅绝对的世界级杰作复古动漫杰作。这是一幅令人赏心悦目的复古动漫杰作，细节无可挑剔，构图令人印象深刻。
+prompt(英文原文): [input.description], 1990s anime, vintage anime, 90's anime style, in the style of hajime sorayama, in the style of greg tocchini, anime masterpiece, pixiv, akira-style art, akira anime art, 4k, high quality.\n\nOverall, it's an absolute world-class masterpiece vintage anime artwork. It's an aesthetically pleasing vintage anime artwork with impeccable attention to detail and impressive composition.
+negative(中文): 透传你自己填写的负面词 (原文占位符 [input.negative || ""], 无专属负面词)
+negative(英文原文): [input.negative || ""]
+
+【霓虹复古动漫】
+prompt(中文): [input.description], 霓虹复古动漫风, 90年代动漫风, 1990年代动漫, hajime sorayama, greg tocchini, 霓虹复古动漫杰作, 动漫艺术, 4K, 高质量。总之，它是一幅绝对的世界级杰作霓虹复古动漫杰作。这是一幅令人赏心悦目的霓虹复古动漫杰作，细节无可挑剔，构图令人印象深刻。
+prompt(英文原文): [input.description], neon vintage anime style, 90's anime style, 1990s anime, hajime sorayama, greg tocchini, neon vintage anime masterpiece, anime art, 4k, high quality.\n\nOverall, it's an absolute world-class masterpiece neon vintage anime artwork. It's an aesthetically pleasing neon vintage anime artwork with impeccable attention to detail and impressive composition.
+negative(中文): 透传你自己填写的负面词 (原文占位符 [input.negative || ""], 无专属负面词)
+negative(英文原文): [input.negative || ""]
+
+【漫画】
+prompt(中文): [input.description], 令人难以置信的手绘漫画, 黑白, Takehiko Inoue(井上雄彦)风格, Katsuhiro Otomo(大友克洋) 和 akira toriyama(鸟山明) 漫画风, rumiko takahashi(高桥留美子) 和 Inio Asano(浅野伊奈夫) 手绘风, Ken Akamatsu(赤松健) 漫画艺术。总之，它是一幅绝对的世界级杰作黑白漫画杰作。这是一幅令人赏心悦目的黑白漫画杰作，细节无可挑剔，构图令人印象深刻。
+prompt(英文原文): [input.description], incredible hand-drawn manga, black and white, in the style of Takehiko Inoue, in the style of Katsuhiro Otomo and akira toriyama manga, hand-drawn art in the style of rumiko takahashi and Inio Asano, Ken Akamatsu manga art.\n\nOverall, it's an absolute world-class masterpiece black and white manga-style artwork. It's an aesthetically pleasing black and white manga artwork with impeccable attention to detail and impressive composition.
+negative(中文): 透传你自己填写的负面词 (原文占位符 [input.negative || ""], 无专属负面词)
+negative(英文原文): [input.negative || ""]
+
+【奇幻世界地图】
+prompt(中文): 关于[input.description]的美丽奇幻地图, 受 middle earth(中土世界)、azeroth(艾泽拉斯)、discworld(碟形世界)、westeros(维斯特洛)、essos(厄索斯)、the witcher world(巫师世界)、tamriel(泰姆瑞尔)、faerûn(费伦)、thedas(泰达斯) 启发的美丽奇幻地图, 4K, 色彩美丽, 清晰, 高分辨率艺术地图, 三维地形地貌, 艺术地图。总之，它是一幅绝对的世界级杰作奇幻世界地图杰作。这是一幅令人赏心悦目的奇幻世界地图杰作，细节无可挑剔，构图令人印象深刻。
+prompt(英文原文): beautiful fantasy map of [input.description], beautiful fantasy map inspired by middle earth and azeroth and discworld and westeros and essos and the witcher world and tamriel and faerûn and thedas, 4k, beautiful colors, crisp, high-resolution artistic map, topographic 3D terrain, artistic map.\n\nOverall, it's an absolute world-class masterpiece fantasy world map. It's an aesthetically pleasing fantasy world map artwork with impeccable attention to detail and impressive composition.
+negative(中文): 透传你自己填写的负面词 (原文占位符 [input.negative || ""], 无专属负面词)
+negative(英文原文): [input.negative || ""]
+
+【奇幻城市地图】
+prompt(中文): 一座城市的鸟瞰图, 展示全城的TTRPG(桌面角色扮演游戏)城市地图, [input.description], 奇幻艺术, 资深高级环境艺术家的大师级作品, 美丽的奇幻地图。总之，它是一幅绝对的世界级杰作奇幻城市地图杰作。这是一幅令人赏心悦目的奇幻城市地图杰作，细节无可挑剔，构图令人印象深刻。
+prompt(英文原文): an aerial view of a city, TTRPG city map showing the full city, [input.description], fantasy art, highly-skilled senior environment artist piece, beautiful fantasy map.\n\nOverall, it's an absolute world-class masterpiece fantasy city map. It's an aesthetically pleasing fantasy city map artwork with impeccable attention to detail and impressive composition.
+negative(中文): 透传你自己填写的负面词 (原文占位符 [input.negative || ""], 无专属负面词)
+negative(英文原文): [input.negative || ""]
+
+【旧世界地图】
+prompt(中文): [input.description]的奇幻世界地图, 奇幻世界地图, 超精细数字绘画, 奇幻艺术, 地图插画, 8K。总之，它是一幅绝对的世界级杰作旧世界风格地图杰作。这是一幅令人赏心悦目的旧世界风格地图杰作，细节无可挑剔，构图令人印象深刻。【后段拼接等距图标变体】[input.description]可爱形象的3D等距渲染, 3D应用图标, 干净的等距设计, 美丽的设计, 柔和渐变背景, 柔和色彩, 居中, 3D Blender渲染, 杰作, 最佳质量, 高分辨率, 8K Octane渲染, 美丽的配色, 柔和顺滑的光影, 物理渲染, 方形图像, 高多边形数
+prompt(英文原文): fantasy world map of [input.description], fantasy world map, highly detailed digital painting, fantasy art, map illustration, 8k.\n\nOverall, it's an absolute world-class masterpiece old world map. It's an aesthetically pleasing old world style map artwork with impeccable attention to detail and impressive composition. [input.description], 3D isometric render of cute [input.description], 3D app icon, clean isometric design, beautiful design, soft gradient background, soft colors, centered, 3D blender render, masterpiece, best quality, high resolution, 8k octane render, beautiful color scheme, soft smooth lighting, physically based rendering, square image, high polycount
+negative(中文): 透传你自己填写的负面词 (原文占位符 [input.negative || ""], 无专属负面词)
+negative(英文原文): [input.negative || ""]
+
+【扁平风格图标】
+prompt(中文): [input.description], 创意图标, 扁平风格图标, 杰作, 高分辨率, 清晰, 美丽的构图与选色, 美丽的扁平绘画风格, Behance获奖作品, 获奖图标插画, 8K, 最佳质量
+prompt(英文原文): [input.description], creative icon, flat style icon, masterpiece, high resolution, crisp, beautiful composition and color choice, beautiful flat painted style, behance contest-winner, award winning icon illustration, 8k, best quality
+negative(中文): 透传你自己填写的负面词 (原文占位符 [input.negative || ""], 无专属负面词)
+negative(英文原文): [input.negative || ""]
+
+【扁平风格Logo】
+prompt(中文): 描绘[input.description]的美丽扁平风格Logo设计, 创意扁平风格Logo设计, dribbble热门, Behance精选, 作品集作品, 极简扁平设计, 令人叹为观止的平面设计, 8K, 高分辨率矢量Logo, 纯色背景, 美到极致的Logo设计, 最佳Logo奖得主
+prompt(英文原文): beautiful flat-style logo design depicting [input.description], creative flat-style logo design, trending on dribbble, featured on behance, portfolio piece, minimal flat design, breathtaking graphic design, 8k, high resolution vector logo, plain background, amazingly beautiful logo design, winner of best logo award
+negative(中文): 透传你自己填写的负面词 (原文占位符 [input.negative || ""], 无专属负面词)
+negative(英文原文): [input.negative || ""]
+
+【游戏艺术图标】
+prompt(中文): [input.description], 一个《英雄联盟》概念艺术图标, 数字艺术Logo, 插画, 英雄联盟风格图标, 受 wlop 风格启发, 8K, Dota 2风格图标, 精细细节, 锐利, 超精细图标, 高分辨率RPG能力/技能/物品图标
+prompt(英文原文): [input.description], a concept art icon for league of legends, a digital art logo, illustration, league of legends style icon, inspired by wlop style, 8k, dota 2 style icon, fine details, sharp, very detailed icon, high resolution rpg ability/spell/item icon
+negative(中文): 透传你自己填写的负面词 (原文占位符 [input.negative || ""], 无专属负面词)
+negative(英文原文): [input.negative || ""]
+
+【数字绘画图标】
+prompt(中文): [input.description], 应用Logo图标, 数字艺术象形图标, ArtStation热门, atey ghailan风格的应用图标, greg rutkowski风格的应用图标, greg tocchini风格的应用图标, james gilleard风格的应用图标, 8K, 高分辨率, 最佳质量
+prompt(英文原文): [input.description], app logo icon, digital art pictogram icon, trending on artstation, app icon in the style of atey ghailan, app icon in the style of greg rutkowski, app icon in the style of greg tocchini, app icon in the style of james gilleard, 8k, high resolution, best quality
+negative(中文): 透传你自己填写的负面词 (原文占位符 [input.negative || ""], 无专属负面词)
+negative(英文原文): [input.negative || ""]
+
+【概念艺术图标】
+prompt(中文): [input.description], 一个概念艺术图标, 数字艺术Logo, 插画, 英雄联盟风格概念艺术Logo图标, 受 wlop 风格启发, 8K, 精细细节, 锐利, 超精细, 高分辨率Logo图标
+prompt(英文原文): [input.description], a concept art icon, a digital art logo, illustration, league of legends style concept art logo icon, inspired by wlop style, 8k, fine details, sharp, very detailed, high resolution logo icon
+negative(中文): 透传你自己填写的负面词 (原文占位符 [input.negative || ""], 无专属负面词)
+negative(英文原文): [input.negative || ""]
+
+【可爱3D图标】
+prompt(中文): [input.description], 一个关于[input.description]的可爱3D图标, 卡通3D图标, 非常可爱的造型, 风格化Octane渲染, 8K, 杰作, 超级可爱, 美丽可爱的完美之作, 美丽柔和的光影, 柔和色彩, 居中, 高分辨率, [input.description], 柔和渐变背景
+prompt(英文原文): [input.description], a cute 3D icon of [input.description], cartoon 3D icon, very cute shape, stylized octane render, 8k, masterpiece, soooo cute, beautiful cute perfection, beautiful soft lighting, soft colors, centered, high resolution, [input.description], soft gradient background
+negative(中文): 透传你自己填写的负面词 (原文占位符 [input.negative || ""], 无专属负面词)
+negative(英文原文): [input.negative || ""]
+
+【蜡笔绘】
+prompt(中文): [input.description], 蜡笔绘
+prompt(英文原文): [input.description], crayon drawing
+negative(中文): 透传你自己填写的负面词 (原文占位符 [input.negative || ""], 无专属负面词)
+negative(英文原文): [input.negative || ""]
+
+【铅笔素描】
+prompt(中文): 黑白铅笔素描, [input.description], 黑白, 令人叹为观止的铅笔插画, 超精细, 4K, 纹理纸, 铅笔纹理, 速写
+prompt(英文原文): black and white pencil drawing, [input.description], black and white, breathtaking pencil illustration, highly detailed, 4k, textured paper, pencil texture, sketch
+negative(中文): 透传你自己填写的负面词 (原文占位符 [input.negative || ""], 无专属负面词)
+negative(英文原文): [input.negative || ""]
+
+【纹身设计】
+prompt(中文): 惊艳的纹身设计, [input.description], 令人叹为观止的纹身设计, 不可思议的纹身设计
+prompt(英文原文): amazing tattoo design, [input.description], breathtaking tattoo design, incredible tattoo design
+negative(中文): 透传你自己填写的负面词 (原文占位符 [input.negative || ""], 无专属负面词)
+negative(英文原文): [input.negative || ""]
+
+【二次元美女】
+prompt(中文): [input.description], 二次元美女角色肖像, 1girl(单个女孩), 超高分辨率, 半写实动漫艺术。精妙动人的动漫作品, 构图与风格美得令人惊叹。总之，它是一幅绝对的世界级杰作动漫杰作。这是一幅令人赏心悦目的动漫杰作，细节无可挑剔，构图令人印象深刻。它是一幅令人赏心悦目的角色肖像。它是一幅令人赏心悦目的图像。(原文此句重复4次)
+prompt(英文原文): [input.description], waifu character portrait, 1girl, very high resolution, semi-realistic anime art. Intricate and impressive anime artwork with stunningly beautiful composition and style.\n\nOverall, it's an absolute world-class masterpiece anime artwork. It's an aesthetically pleasing waifu artwork with impeccable attention to detail and impressive composition. It's an aesthetically pleasing character portrait. It's an aesthetically pleasing image. It's an aesthetically pleasing image. It's an aesthetically pleasing image. It's an aesthetically pleasing image.
+negative(中文): 透传你自己填写的负面词 (原文占位符 [input.negative || ""], 无专属负面词)
+negative(英文原文): [input.negative || ""]
+
+【游戏王卡图】
+prompt(中文): 关于[input.description]的游戏王卡牌艺术, genzoman风格, Akina Fujiwara风格, rossdraws风格, 游戏王怪兽, 特写, 绘画风细节, 令人叹为观止的艺术, 居中, 杰作, 构图惊艳, [input.description]。总之，它是一幅绝对的世界级杰作《游戏王》启发杰作。这是一幅令人赏心悦目的《游戏王》启发杰作，细节无可挑剔，构图令人印象深刻。
+prompt(英文原文): yugioh card art for [input.description], art in the style of genzoman, in the style of Akina Fujiwara, in the style of rossdraws, yugioh monster, close up, painterly details, breathtaking art, centered, masterpiece, amazing composition, [input.description.length < 30 ? input.description : ""].\n\nOverall, it's an absolute world-class masterpiece "Yu-Gi-Oh!"-inspired artwork. It's an aesthetically pleasing Yu-Gi-Oh inspired artwork with impeccable attention to detail and impressive composition.
+negative(中文): 透传你自己填写的负面词 (原文占位符 [input.negative || ""], 无专属负面词)
+negative(英文原文): [input.negative || ""]
+
+【传统日本画·浮世绘】
+prompt(中文): [input.description], 浮世绘艺术风格, 传统日本名作
+prompt(英文原文): [input.description], in ukiyo-e art style, traditional japanese masterpiece
+negative(中文): 透传你自己填写的负面词 (原文占位符 [input.negative || ""], 无专属负面词)
+negative(英文原文): [input.negative || ""]
+
+【日本画 (Nihonga)】
+prompt(中文): 关于[input.description]的日本画Nihonga, 日本画, 古代日本绘画, 精细, 细节丰富
+prompt(英文原文): japanese nihonga painting about [input.description], Nihonga, ancient japanese painting, intricate, detailed
+negative(中文): 透传你自己填写的负面词 (原文占位符 [input.negative || ""], 无专属负面词)
+negative(英文原文): [input.negative || ""]
+
+【黏土动画】
+prompt(中文): [input.description], 黏土动画(claymation), 不可思议的黏土动画风格, 《Kubo and the Two Strings(魔弦传说)》风格的艺术, 《Missing Link(遗失的环节, 2019)》艺术风格, 黏土纹理, 黏土动画, 定格黏土动画
+prompt(英文原文): [input.description], claymation, incredible claymation style, kubo and the two strings style art, Missing Link 2019 art style, clay texture, clay animation, stop-motion clay
+negative(中文): 透传你自己填写的负面词 (原文占位符 [input.negative || ""], 无专属负面词)
+negative(英文原文): [input.negative || ""]
+
+【卡通】
+prompt(中文): [input.description], 卡通风格的艺术, 卓越的线条, 好看的色彩与构图, 大胆线条, 杰作, Dana Terrace风格的可爱艺术, Rebecca Sugar风格, ry-spirit风格, 令人惊叹且治愈的卡通风艺术, 可爱艺术风格, (ArtStation热门)
+prompt(英文原文): [input.description], cartoon-style art, superb linework, nice colors and composition, bold linework, masterpiece, cute art in the style of Dana Terrace, in the style of Rebecca Sugar, in the style of ry-spirit, amazing and wholesome cartoon-style art, cute art style, (trending on artstation)
+negative(中文): 透传你自己填写的负面词 (原文占位符 [input.negative || ""], 无专属负面词)
+negative(英文原文): [input.negative || ""]
+
+【诅咒照片/灵异照片】
+prompt(中文): [input.description]的诅咒照片, 诡异且被诅咒的, 绝对的诅咒照片, 不不不不不, 这到底是什么鬼, 令人不安的照片, cursed_thing(被诅咒之物), cursedimages(诅咒图像社区), 无上下文, 诅咒图像, 糟糕的照片, 怪异的照片, 非常奇怪, 彩色照片, 恐怖照片, 噩梦燃料
+prompt(英文原文): cursed photo of [input.description], creepy and cursed, absolutely cursed photo, nope nope nope nope, what the actual f, unsettling photo, cursed_thing, cursedimages, no context, cursed image, bad photo, weird photo, very strange, color photo, creepy photo, nightmare fuel
+negative(中文): 透传你自己填写的负面词 (原文占位符 [input.negative || ""], 无专属负面词)
+negative(英文原文): [input.negative || ""]
+
+【可爱3D图标套装】
+prompt(中文): [input.description], 一套可爱的小3D图标, 可爱3D图标, 非常可爱的造型, 风格化Octane渲染, 8K, 杰作, 超级可爱, 美丽可爱的完美之作, 美丽柔和的光影, 柔和色彩, 居中, 高分辨率, [input.description], 可爱图标套装
+prompt(英文原文): [input.description], a set of lovely little 3D icons, cute 3D icons, very cute shapes, stylized octane render, 8k, masterpiece, soooo cute, beautiful cute perfection, beautiful soft lighting, soft colors, centered, high resolution, [input.description], cute icon set
+negative(中文): 透传你自己填写的负面词 (原文占位符 [input.negative || ""], 无专属负面词)
+negative(英文原文): [input.negative || ""]
+
+============================================================
+附录: t2i-styles 修饰词定义 (photoModifiers / animeModifiers / furryModifiers / landscapeModifiers)
+说明: 上面各条风格的 shot(镜头)/color(色彩)/effect(效果)/genre(类型) 子选项取自这里。
+      每行格式为「选项名 = , 拼接片段」; 片段是要拼进英文提示词的原文, 故保留英文, 选项名译为中文。
+============================================================
+
+photoModifiers (照片类修饰词)
+  shot 镜头:
+    极限特写 = , extreme close-up
+    低角度 = , low-angle shot
+    高角度 = , high-angle shot
+    航拍 = , aerial shot
+    特写 = , close-up shot
+    肖像特写 = , close-up portrait
+    微距 = , macro shot
+    广角 = , wide-angle shot
+    建立镜头 = , establishing shot
+    过肩镜头 = , over-the-shoulder shot
+    长焦 = , telephoto shot
+    手持拍摄 = , handheld shot
+    全景 = , panoramic shot
+    戏剧性角度 = , dramatic angle, extreme angle shot
+  color 色彩:
+    鲜艳 = , vibrant color grading
+    暖色 = , warm color grading
+    冷色 = , cool-toned color grading
+    粉彩 = , pastel color grading
+    明亮 = , bright color grading
+    柔和低饱和 = , muted color grading
+    霓虹 = , neon color grading
+    双色调 = , duotone color grading
+    单色 = , monochrome
+    冷峻洁净 = , cool-toned sterile colors
+  effect 效果:
+    虚化光斑 = , bokeh
+    移轴效果 = , tilt-shift effect
+    柔焦 = , soft focus
+    背景虚化 = , shallow depth of field
+    色差 = , chromatic aberrations
+    漏光 = , light leaks
+    背投 = , rear projection
+    镜头光晕 = , lens flare
+    长曝光 = , long exposure
+    黄金时刻 = , golden hour
+    剪影 = , silhouette
+  genre 类型 (在 Cinematic 条目下):
+    冒险 = , adventure
+    B级恐怖片 = , b-horror film screencap
+    史诗奇幻 = , epic fantasy
+    科幻 = , sci-fi
+    黑色电影 = , film noir
+    恐怖 = , horror
+    独立电影 = , indie film screencap
+    西部片 = , western, wild west
+    惊悚片 = , thriller
+
+animeModifiers (动漫类修饰词)
+  style 画风:
+    吉卜力 = , Ghibli art style, Spirited Away art style
+    你的名字 = , Your Name art style
+    千年女优(Paprika) = , Paprika art style
+    我的英雄学院 = , My Hero Academia art style
+    全职猎人 = , Hunter x Hunter art style
+    进击的巨人 = , Attack on Titan art style
+  effect 效果:
+    多视图 = , multiple views
+    卡通风 = , cartoon-style bold line work, vibrant colors, cel shading
+    复古 = , cel shading, vintage anime
+    空灵 = , glow, god rays, ethereal, dreamy, heavenly, otherworldly, dream-like, breathtaking, captivating, divine
+    描边 = , outline, white outline
+
+furryModifiers (福瑞类修饰词) effect 效果:
+    人脸 = , human face, not furry
+    多视图 = , multiple views
+    卡通风 = , cartoon-style bold line work, vibrant colors, cel shading
+    复古 = , cel shading, vintage anime
+    空灵 = , glow, god rays, ethereal, dreamy, heavenly, otherworldly, dream-like, breathtaking, captivating, divine
+    描边 = , outline, white outline
+
+landscapeModifiers (风景类修饰词)
+  shot 镜头:
+    航拍 = , aerial view
+    低角度 = , low-angle view
+    高角度 = , high-angle view
+    广角 = , wide-angle view
+  color 色彩:
+    鲜艳 = , vibrant color tones
+    暖色 = , warm-toned colors
+    冷色 = , cool-toned colors
+    粉彩 = , pastel tones
+    柔和低饱和 = , muted color grading
+    日落色 = , sunset color tones
+    单色 = , monochrome
+  effect 效果:
+    移轴效果 = , tilt-shift effect
+    黄金时刻 = , golden hour
+    雾气 = , misty
+    水面倒影 = , water reflection
+    太阳光晕 = , sun flare
+    星芒 = , starburst effect
+    光轨 = , light trails
+    长曝光 = , long exposure
+    柔焦 = , soft focus
+
+============================================================
+提取备注: 本文件由脚本从 perchance.org 官方 API 返回的源码中自动提取英文原文,
+中文译文由AI逐条翻译; AI Studio Pro 预设 7 条, t2i-styles 风格 61 条, 修饰词附录完整。
+============================================================
